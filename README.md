@@ -1,7 +1,7 @@
 # Exno.7-Develop a prompt-based application tailored to their personal needs, fostering creativity and practical problem-solving skills while leveraging the capabilities of large language models.
 
 # Date:30/11/2026
-# Register no:2122250400776
+# Register no:212225040076
 ### Aim
 
 To develop a prompt-based AI Study Planner using ChatGPT that helps students organize subjects, create study schedules, set priorities, and receive personalized study suggestions using natural language prompts.
